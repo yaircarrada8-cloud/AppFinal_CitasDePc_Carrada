@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="ipn.upiicsa.com.example.citasdepc">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CitasdePC">
+
+        <activity
+            android:name=".ui.bienvenida.BienvenidaActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.login.LoginActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.login.RegistroActivity"
+            android:exported="false" />
+
+        <activity android:name=".ui.admin.AdminDashboardActivity" />
+        <activity android:name=".ui.prestador.PrestadorDashboardActivity" />
+        <activity android:name=".ui.cliente.ClienteDashboardActivity" />
+
+        <activity android:name=".ui.password.CambiarPasswordActivity" />
+        <activity android:name=".ui.citas.CrearCitaActivity" />
+        <activity android:name=".ui.citas.VerCitasActivity" />
+        <activity android:name=".ui.prestador.VerCitasPrestadorActivity" />
+        <activity android:name=".ui.servicios.ServiciosActivity" />
+        <activity android:name=".ui.admin.AdminServiciosActivity" />
+        <activity android:name=".ui.admin.AgregarServicioActivity" />
+
+    </application>
+</manifest>
